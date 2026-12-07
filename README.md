@@ -47,7 +47,7 @@ When an EC2 instance termination event is recorded, the Metric Filter detects it
 This project demonstrates how AWS monitoring and notification services can be integrated to track EC2 termination activities. It helps improve infrastructure monitoring, security awareness, and operational visibility.
 
 ## Project Screenshots
-![click to view](Screenshots/alert%20msg)
+![click to view](Screenshots/Alert%20msg)
 
 
 ## Key Learning Outcomes
