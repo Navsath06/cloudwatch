@@ -27,7 +27,7 @@ This project demonstrates how to monitor EC2 instance termination events using A
 5. The matching event increments a custom CloudWatch metric.
 6. A CloudWatch Alarm monitors the metric.
 7. When the alarm threshold is reached, Amazon SNS sends an email notification to the subscribed email address.
-   ![Click to view workflow](Screenshots/cloudwatch%20arch.png)
+   [Click to view workflow](Screenshots/cloudwatch%20arch.png)
 
 ## Implementation Steps
 1. Configure AWS CloudTrail to capture management events.
@@ -47,7 +47,7 @@ When an EC2 instance termination event is recorded, the Metric Filter detects it
 This project demonstrates how AWS monitoring and notification services can be integrated to track EC2 termination activities. It helps improve infrastructure monitoring, security awareness, and operational visibility.
 
 ## Project Screenshots
-![click to view](Screenshots/Alert%20msg)
+![click to view](Screenshots/Alert%20msg.png)
 
 
 ## Key Learning Outcomes
